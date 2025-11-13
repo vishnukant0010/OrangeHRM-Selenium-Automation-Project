@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Test Suite">
+    <test name="All Tests">
+        <classes>
+            <class name="com.orangehrm.framework.tests.LoginTest"></class>
+            <class name="com.orangehrm.framework.tests.AdminTest"/>
+            <class name="com.orangehrm.framework.tests.Login_AdminUser"></class>            <class name="com.orangehrm.framework.tests.Admin_Verify_NewEmployee_Info"></class>
+            <class name="com.orangehrm.framework.tests.AdminChangePasswordTest"></class>
+            <class name="com.orangehrm.framework.tests.NewUser_Leave_Apply"></class>
+            <class name="com.orangehrm.framework.tests.LeaveApprovalTest"></class>
+            <class name="com.orangehrm.framework.tests.LeaveEntitlementTest"></class>
+            <class name="com.orangehrm.framework.tests.Enable_Disable_Modules"></class>
+        </classes>
+    </test>
+</suite>
